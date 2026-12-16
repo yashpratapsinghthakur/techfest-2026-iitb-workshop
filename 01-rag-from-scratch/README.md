@@ -1,8 +1,8 @@
-# Part 1: Build RAG from Scratch 🔎
+# Part 1: Build RAG from Scratch 
 
 > **TechFest 2026 · IIT Bombay** · Workshop by [Vinayak Gavariya](https://github.com/vinayakgavariya)
 >
-> ⏱️ ~35 minutes · 🐍 Python 3.8+ · 📦 **zero pip installs** (only the optional PDF step uses `pypdf`)
+>  ~35 minutes ·  Python 3.8+ ·  **zero pip installs** (only the optional PDF step uses `pypdf`)
 
 By the end you will have a chatbot that answers questions about documents
 the LLM has **never seen**, and you'll understand every line of it, because
